@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="../style.css">
 <script>document.documentElement.classList.add('js')</script>
 <script src="../site.js" defer></script>
+<script src="../count.js" defer></script>
 </head>
 <body>
 <header class="wrap top">
@@ -43,11 +44,15 @@
 <ul>
 <li>Staff at your gym, if you have one, including the workouts, meals, water and weight you log in the app.</li>
 <li>The Gymmate team, when needed to run the service or help your gym.</li>
-<li>Companies that run parts of Gymmate for us: Supabase (database and sign-in), Vercel (web hosting), Expo (app updates), Google (sign-in) and GitHub (this website and the app download). Their servers may be outside your country.</li>
+<li>Companies that run parts of Gymmate for us: Supabase (database and sign-in), Vercel (web hosting), Expo (app updates), Google (sign-in, and counting visits if you agree) and GitHub (this website and the app download). Their servers may be outside your country.</li>
 </ul>
 <p>Exercise videos play from YouTube, so Google may receive data when you watch one. We do not sell your data, show ads or use advertising trackers.</p>
+<h2>Counting visits</h2>
+<p>If you agree, Google Analytics counts visits to this website and use of the member app. Google receives the pages or screens you open, taps on buttons such as "Get the app", your type of device and browser, and your approximate location, such as your city. We never send it your name, email, workouts, meals or measurements, and we don't use it for ads. Google may process this outside your country.</p>
+<p>If you say no, nothing is sent to Google Analytics and everything works the same. In the member app, change your choice on the profile page. For this website, change it here: <span id="count-state"></span></p>
+<p><button class="button plain" type="button" id="count-choice" hidden></button></p>
 <h2>Cookies</h2>
-<p>The admin site uses cookies to keep you signed in and remember simple choices, such as whether the side menu is open. This website sets no cookies.</p>
+<p>The admin site uses cookies to keep you signed in and remember simple choices, such as whether the side menu is open. This website and the member app use Google Analytics cookies only if you agree.</p>
 <h2>The demos</h2>
 <p>The demos use made-up people. Anything you change in a demo stays in your browser and is erased when you sign out of it. Please don't enter real people's details.</p>
 <h2>How long we keep it</h2>

@@ -794,3 +794,14 @@ footer .end { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--l
 .with .button { width: 100%; }
 .test { padding: 10px 6px; font-size: 0.95rem; }
 @media (max-width: 760px) { .hero .buttons .with { flex: 1 1 100%; } }
+
+/* The question about counting visits (count.js). */
+.ask-count { position: fixed; z-index: 20; left: 20px; right: 20px; bottom: 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; max-width: 620px; padding: 16px 20px; border: 1px solid var(--line); border-radius: 16px; background: #fff; box-shadow: 0 12px 32px -12px rgb(0 0 0 / 30%); font-size: 0.95rem; line-height: 1.5; }
+.ask-count p { flex: 1 1 260px; }
+.ask-count .button, #count-choice { min-height: 44px; font-family: inherit; cursor: pointer; }
+@media (max-width: 480px) {
+  .ask-count { left: 12px; right: 12px; bottom: 12px; padding: 14px 16px; }
+  .ask-count .buttons, .ask-count .button { flex: 1 1 100%; }
+  .ask-count .buttons { flex-wrap: nowrap; }
+  .ask-count .button { flex-basis: 0; }
+}
